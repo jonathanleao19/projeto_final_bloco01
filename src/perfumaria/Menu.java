@@ -139,10 +139,10 @@ public class Menu {
 	}
 
 	public static void sobre() {
-		System.out.println("*****************************************************");
-		System.out.println("Projeto Desenvolvido por: ");
-		System.out.println("Seu Nome Completo - seu.email@generation.org");
+		System.out.println("ººººººººººººººººººººººººººººººººººººººººººººººººººººº");
+		System.out.println("Projeto Desenvolvido por: Jonathan ");
+		System.out.println("Jonathan Leao - jonathanl@generation.org");
 		System.out.println("://github.com");
-		System.out.println("*****************************************************");
+		System.out.println("ººººººººººººººººººººººººººººººººººººººººººººººººººººº");
 	}
 }
